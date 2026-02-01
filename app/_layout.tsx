@@ -1,6 +1,11 @@
 import { Stack } from "expo-router";
-import '../globals.css';
+import "../globals.css";
 
 export default function RootLayout() {
-  return <Stack />;
+  return (
+    <Stack screenOptions={{ headerShown: false }}>
+      <Stack.Screen name="(tabs)" />
+      <Stack.Screen name="movie/[id]" />
+    </Stack>
+  );
 }
